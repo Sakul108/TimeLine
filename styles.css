@@ -140,3 +140,34 @@ footer{
    
     border-radius: 6px;
 }
+
+
+@media (max-width: 1024px) {
+    .check { padding: 10px 100px; }
+    .container { width: 80%; left: 10% !important; margin: 15px 0; }
+    .textbox { font-size: 1rem; padding: 18px 25px; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+    .check { padding: 10px 20px; }
+    .container { width: 100%; left: 0 !important; margin: 10px 0; }
+    .brief::after { left: 20px; margin-left: 0; }
+    .textbox { font-size: 0.9rem; padding: 15px 20px; }
+
+    /* Slide-up animation */
+    @keyframes slideInUp {
+        0% { opacity: 0; transform: translateY(20px); }
+        100% { opacity: 1; transform: translateY(0); }
+    }
+
+    .left-container, .right-container {
+        animation: slideInUp 1.2s ease forwards;
+    }
+}
+
+/* Extra small screens */
+@media (max-width: 480px) {
+    .textbox { font-size: 0.85rem; padding: 12px 15px; }
+    .brief { margin: 80px 10px; }
+}
